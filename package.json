@@ -1,10 +1,10 @@
 {
-  "name": "@sunwood-ai-labs/source-sage-mcp-server",
+  "name": "@iflow-mcp/sunwood-ai-labs-source-sage-mcp-server",
   "version": "0.1.0",
   "description": "A directory structure visualization MCP server",
   "type": "module",
   "bin": {
-    "source-sage": "./build/index.js"
+    "iflow-mcp_sunwood-ai-labs-source-sage-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
